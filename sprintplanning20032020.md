@@ -1,10 +1,12 @@
-# Daily Meeting: DD-MM-YYYY
+# Daily Meeting: 27-03-2020
 
 | Assistant  | Role  |  
 |---|---|
-| XXXXX  | Developer  |   
-| XXXXX |  Front-End Expert |  
-| XXXXX |  Scrum Master |  
+| Robert Munne| Back-End Developer  |
+| Jorge Nueno| Back-End Developer  |    
+| Pau Ibéñez|  Front-End Developer  |
+| Gerard Gonzalez|  Front-End Developer  | 
+| Aitor Corchero |  Scrum Master |  
 
 ## Problems/Difficulties
 | Problem  | Task  | Owner | Description |
