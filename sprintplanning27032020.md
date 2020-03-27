@@ -17,6 +17,9 @@ Considering the proposed distribution in the model Kanban, the overall activitie
 
 | Team Member  | Overall Task Desription  |  
 |---|---|
-| XXXXX  | Task Description  |   
-| XXXXX |  Task Description |  
-| XXXXX |  Task Description |  
+| Mario Marti | Llistar totes les instal·lacions del complex |   
+| Pau Ibáñez |  Filtrar les instal·lacions segons esports |  
+| Pau Ibáñez |  Consultar la disponibilitat d’una instal·lació |  
+| Jorge Nueno |  Afegir nova reserva al conjunt de reserves actuals |  
+| Robert Munne|  Llistar les instal·lacions reservades |  
+| Gerard Gonzalez |  Calcular i mostrar preu total de la reserva |  
