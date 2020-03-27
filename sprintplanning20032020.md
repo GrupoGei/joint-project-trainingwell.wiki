@@ -1,20 +1,21 @@
-# Daily Meeting: 27-03-2020
+# Sprint Planing Title (YY-MM-YYYY)
 
 | Assistant  | Role  |  
 |---|---|
- 
-
-## Problems/Difficulties
-| Problem  | Task  | Owner | Description |
-|---|---|---|---|
-| _P1_ | _Login Task_ | _Assistant1_ | _There is imposible to retrieve data from the backend_|
+| XXXXX  | Developer  |   
+| XXXXX |  Front-End Expert |  
+| XXXXX |  Scrum Master |  
 
 
-## Actions
-| Type  | Description  | Owner | Deadline |
-|---|---|---|---|
-| D | Revise backend login api service | _Assistant2_ | 10-10-2018|
+## Spring Planing Overview
 
-T: Task
-D: Decision
-I: Information
+*Here you need to include a picture of the Spring Planning in the model Kanban*
+
+
+Considering the proposed distribution in the model Kanban, the overall activities to be performed by the team are: 
+
+| Team Member  | Overall Task Desription  |  
+|---|---|
+| XXXXX  | Task Description  |   
+| XXXXX |  Task Description |  
+| XXXXX |  Task Description |  
