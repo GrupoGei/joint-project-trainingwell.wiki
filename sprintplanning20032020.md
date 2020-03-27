@@ -2,11 +2,7 @@
 
 | Assistant  | Role  |  
 |---|---|
-| Robert Munne| Back-End Developer  |
-| Jorge Nueno| Back-End Developer  |    
-| Pau Ibéñez|  Front-End Developer  |
-| Gerard Gonzalez|  Front-End Developer  | 
-| Aitor Corchero |  Scrum Master |  
+ 
 
 ## Problems/Difficulties
 | Problem  | Task  | Owner | Description |
