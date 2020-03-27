@@ -1,16 +1,17 @@
-# Sprint Planing Title (YY-MM-YYYY)
+# Sprint Planing Title (27-03-2020)
 
 | Assistant  | Role  |  
 |---|---|
-| XXXXX  | Developer  |   
-| XXXXX |  Front-End Expert |  
-| XXXXX |  Scrum Master |  
+| Robert Munne| Back-End Developer  |
+| Jorge Nueno| Back-End Developer  |    
+| Pau Ibéñez|  Front-End Developer  |
+| Gerard Gonzalez|  Front-End Developer  | 
+| Aitor Corchero |  Scrum Master | 
 
 
 ## Spring Planing Overview
 
-*Here you need to include a picture of the Spring Planning in the model Kanban*
-
+![Model Kanban](file:///C:/Users/Hp/Desktop/kanban.PNG)
 
 Considering the proposed distribution in the model Kanban, the overall activities to be performed by the team are: 
 
