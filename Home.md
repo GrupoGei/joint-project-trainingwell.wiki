@@ -6,7 +6,8 @@
 ## Daily Meetings
 [Daily Meeting 27/03/2020](./daily27032020) <br>
 [Daily Meeting 01/04/2020](./daily01042020) <br>
-[Daily Meeting 03/04/2020](./daily03042020)
+[Daily Meeting 03/04/2020](./daily03042020) <br>
+[Daily Meeting 09/04/2020](./daily09042020)
 
 ## Sprint Review
 
