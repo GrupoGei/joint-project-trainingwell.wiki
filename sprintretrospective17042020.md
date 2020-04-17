@@ -2,9 +2,11 @@
 
 | Assistant  | Role  |  
 |---|---|
-| XXXXX  | Developer  |   
-| XXXXX |  Front-End Expert |  
-| XXXXX |  Scrum Master |  
+| Robert Munne| Back-End Developer  |
+| Jorge Nueno| Back-End Developer  |    
+| Pau Ibáñez|  Front-End Developer  |
+| Gerard Gonzalez|  Front-End Developer  | 
+| Aitor Corchero |  Scrum Master | 
 
 ## Retrospective Overview 
 
