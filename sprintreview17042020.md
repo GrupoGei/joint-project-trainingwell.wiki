@@ -31,6 +31,5 @@ For the conclusions we need to reflect improvement points reflected by our custo
 
 | Client Improvement  | Description |  
 |---|---|
-| Client Improvement Action 1 | Task Description  |  
-| Client Improvement Action 2  |  Task Description | 
-| Client Improvement Action 3  |  Task Description | 
+| Develop corporate initial page | Improve the visual aspect of the page and add fetures for non-registered users  |  
+| Reservation page calendar  |  Deploy a calendar feature for the reservation view | 
