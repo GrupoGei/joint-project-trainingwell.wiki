@@ -12,7 +12,7 @@
 
 *Here we need an image reflecting the advances in the Burn-down graph. Complementing the image, we need a small paragraph describing the Scrum Master opinion about the advances.*
 
-[IMAGE GOES HERE]
+![burndown](https://user-images.githubusercontent.com/47503999/79546766-41296080-8093-11ea-9e93-32a08d2311d5.PNG)
 
 [DESCRIPTION GOES HERE]
 
