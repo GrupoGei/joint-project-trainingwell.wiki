@@ -4,7 +4,7 @@
 
 | Action  | Brief Description  | Completed  
 |---|---|---|
-| Llistar totes les instal·lacions del complex | Listing all installations from the complex so the event organizer can choose one to reserve  | Yes |
+| Llistar totes les instal·lacions del complex | List all installations from the complex so the event organizer can choose one to reserve  | Yes |
 | Filtrar les instal·lacions segons esports |  Allow filter the installations according to sport in the installation list page |  Yes |
 | Consultar la disponibilitat d’una instal·lació |  Consult a day in the calendar in order to see what hours are reserved and choose one to reserve | Yes |
 | Afegir nova reserva al conjunt de reserves actuals |  Being able to add more than one reservation to the current reservations process in the user session | Yes |
