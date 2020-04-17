@@ -10,19 +10,18 @@
 
 ## Burn-down Graph
 
-*Here we need an image reflecting the advances in the Burn-down graph. Complementing the image, we need a small paragraph describing the Scrum Master opinion about the advances.*
 
 ![burndown](https://user-images.githubusercontent.com/47503999/79546766-41296080-8093-11ea-9e93-32a08d2311d5.PNG)
 
-[DESCRIPTION GOES HERE]
 
+Once completed the reservation part, the burn-down graph made a drastic drop due to the amount of stories contained in the Epic issue "Organitzador realitza reserva". The rest of the project has advanced progressly but could have been more constant.
 
 ## Brun-up (Velocity) Graph
 *Here we need an image reflecting the advances in the Burn-up graph. Complementing the image, we need a small paragraph describing the Scrum Master opinion about the advances.*
 
-[IMAGE GOES HERE]
+![velocity](https://user-images.githubusercontent.com/47503999/79547277-f78d4580-8093-11ea-8aaf-0031dbc76313.PNG)
 
-[DESCRIPTION GOES HERE]
+The graph only shows the progress from the first sprint. It reflects the work done with the high and epic labeled issues.
 
 ## Client Improvements 
 
