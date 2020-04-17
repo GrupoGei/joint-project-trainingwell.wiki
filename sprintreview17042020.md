@@ -4,9 +4,12 @@
 
 | Action  | Brief Description  | Completed  
 |---|---|---|
-| Overall Action 1 Title  | Task Description  |   [Yes/No] |
-| Overall Action 2 Title |  Task Description |  [Yes/No] |
-| Overall Action 3 Title |  Task Description |  [Yes/No] |
+| Llistar totes les instal·lacions del complex | Listing all installations from the complex so the event organizer can choose one to reserve  | Yes |
+| Filtrar les instal·lacions segons esports |  Allow filter the installations according to sport in the installation list page |  Yes |
+| Consultar la disponibilitat d’una instal·lació |  Consult a day in the calendar in order to see what hours are reserved and choose one to reserve | Yes |
+| Afegir nova reserva al conjunt de reserves actuals |  Being able to add more than one reservation to the current reservations process in the user session | Yes |
+| Llistar les instal·lacions reservades | List all the installations reserved by the organizer in the current session | Yes |
+| Calcular i mostrar preu total de la reserva | Add all the reserves prices and show it to the organizer | Yes |
 
 ## Burn-down Graph
 
