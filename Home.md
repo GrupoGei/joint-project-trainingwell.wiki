@@ -1,7 +1,7 @@
 # Trainingwell App SCRUM Management
 
 ## Sprint Planning
-[Sprint Planning 27/03/2020](./sprintplanning27032020)
+[Sprint Planning 27/03/2020](./sprintplanning27032020)<br>
 [Sprint Planning 22/04/2020](./sprintplanning22042020)
 
 ## Daily Meetings
