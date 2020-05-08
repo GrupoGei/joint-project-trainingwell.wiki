@@ -12,16 +12,13 @@
 | Calcular i mostrar preu total de la reserva | Add all the reserves prices and show it to the organizer | Yes |
 
 ## Burn-down Graph
-
-
-
+![burndown](https://user-images.githubusercontent.com/47503999/81382962-892a2900-910f-11ea-9fa4-0b366fdf0b50.PNG)
 
 
 Once completed the reservation part, the burn-down graph made a drastic drop due to the amount of stories contained in the Epic issue "Organitzador realitza reserva". The rest of the project has advanced progressly but could have been more constant.
 
 ## Brun-up (Velocity) Graph
-![burndown](https://user-images.githubusercontent.com/47503999/81382962-892a2900-910f-11ea-9fa4-0b366fdf0b50.PNG)
-
+![velocity](https://user-images.githubusercontent.com/47503999/81383186-e8883900-910f-11ea-81a0-70fa6540cb86.PNG)
 
 The graph only shows the progress from the first sprint. It reflects the work done with the high and epic labeled issues.
 
