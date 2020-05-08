@@ -10,7 +10,7 @@
 
 ## Spring Planing Overview
 
-
+![backlog](https://user-images.githubusercontent.com/47503999/81387103-71a26e80-9116-11ea-9a62-9cc857fb3ba8.PNG)
 
 Considering the proposed distribution in the model Kanban, the overall activities to be performed by the team are: 
 
