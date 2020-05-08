@@ -1,4 +1,4 @@
-# Sprint Planing Title (22-04-2020)
+# Sprint Planning Title (08-05-2020)
 
 | Assistant  | Role  |  
 |---|---|
