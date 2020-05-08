@@ -2,7 +2,8 @@
 
 ## Sprint Planning
 [Sprint Planning 27/03/2020](./sprintplanning27032020)<br>
-[Sprint Planning 22/04/2020](./sprintplanning22042020)
+[Sprint Planning 22/04/2020](./sprintplanning22042020)<br>
+[Sprint Planning 08/05/2020](./sprintplanning08052020)
 
 ## Daily Meetings
 [Daily Meeting 27/03/2020](./daily27032020) <br>
