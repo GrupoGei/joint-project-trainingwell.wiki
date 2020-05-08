@@ -4,18 +4,22 @@
 
 | Action  | Brief Description  | Completed  
 |---|---|---|
-| Llistar totes les instal·lacions del complex | List all installations from the complex so the event organizer can choose one to reserve  | Yes |
-| Filtrar les instal·lacions segons esports |  Allow filter the installations according to sport in the installation list page |  Yes |
-| Consultar la disponibilitat d’una instal·lació |  Consult a day in the calendar in order to see what hours are reserved and choose one to reserve | Yes |
-| Afegir nova reserva al conjunt de reserves actuals |  Being able to add more than one reservation to the current reservations process in the user session | Yes |
-| Llistar les instal·lacions reservades | List all the installations reserved by the organizer in the current session | Yes |
-| Calcular i mostrar preu total de la reserva | Add all the reserves prices and show it to the organizer | Yes |
+| Mostra llista de les instal·lacions al gerent i els preus i descomptes actuals | Show instalations and its price and discount in order to modify the base price | Yes |
+| Permet modificar els preus i els descomptes de les instal·lacions | Modify instalation prices and discounts | Yes |
+| Mostra llista de les instal·lacions al responsable | Show instalations to the responsible in order to modify the attributes | Yes |
+| Permet modificar els atributs de les instal·lacions | Modify installation attributes  | Yes |
+| Permet eliminar una instal·lació | Delete a selected instalation by the responsible  | Yes |
+| Permet crear una instal·lació | Create a new instalation by the responsible | Yes |
+| Permet filtrar les instal·lacions segons l'esport | Filter installation by sports | Yes |
+| Mostra llista de les reserves fetes | List all reservations | Yes |
+| Filtrar per nom d'usuari les reserves | Filter a reservation by organizer | Yes |
+| Eliminar una reserva | Delete a reservation | Yes |
+
 
 ## Burn-down Graph
 ![burndown](https://user-images.githubusercontent.com/47503999/81382962-892a2900-910f-11ea-9fa4-0b366fdf0b50.PNG)
 
-
-Once completed the reservation part, the burn-down graph made a drastic drop due to the amount of stories contained in the Epic issue "Organitzador realitza reserva". The rest of the project has advanced progressly but could have been more constant.
+The django instance modification part took more time but once completed the project progressed faster.
 
 ## Brun-up (Velocity) Graph
 ![velocity](https://user-images.githubusercontent.com/47503999/81383186-e8883900-910f-11ea-81a0-70fa6540cb86.PNG)
@@ -28,5 +32,5 @@ For the conclusions we need to reflect improvement points reflected by our custo
 
 | Client Improvement  | Description |  
 |---|---|
-| Develop corporate initial page | Improve the visual aspect of the page and add fetures for non-registered users  |  
+| Keep developing corporate initial page | Add fetures for non-registered users  |  
 | Reservation page calendar  |  Deploy a calendar feature for the reservation view | 
