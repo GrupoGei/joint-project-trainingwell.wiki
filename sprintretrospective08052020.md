@@ -12,17 +12,15 @@
 
 | Team Member  | Issue Found  |  
 |---|---|
-| Everyone | Coordination issues between the team members along the project  |   
-| Pau Ibáñez|  Problems with the development of bigger functional actions |  
+| Everyone | Coordination issues have been improved but still need more cooperative work  |   
 | Gerard Gonzalez|  Difficulties finding best html templates that fit with the project standards |
 
 ## Restrospective Actions
 
 | Action  | Description |  
 |---|---|
-| Action 1  | Referring the second issue, the key is to split the bigger problems into small parts for better development|   
-| Action 2 |  Referring the third issue, to invest more time in template and html knowledge |  
-| Action 3 |  Description of the action to overcome the identified issues  |
+| Action 1  |  Referring the second issue, to invest more time in template and html knowledge |  
+| Action 2  | Improve comunication between the team members |
 
 ## Next Sprint Team Organization
 
