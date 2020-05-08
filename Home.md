@@ -20,6 +20,6 @@
 [Sprint Review 17/04/2020](./sprintreview17042020) <br>
 [Sprint Review 08/05/2020](./sprintreview08052020)
 ## Sprint Retrospective
-[Sprint Retrospective 17/04/2020](./sprintretrospective17042020)
-
+[Sprint Retrospective 17/04/2020](./sprintretrospective17042020) <br>
+[Sprint Retrospective 08/05/2020](./sprintretrospective08052020)
 
