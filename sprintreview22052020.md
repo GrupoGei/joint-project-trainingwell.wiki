@@ -15,9 +15,9 @@
 |Proporciona informe d'ingressos-despeses| Provide income and costs reports| Yes |
 
 ## Burn-down Graph
+![burndown](https://user-images.githubusercontent.com/47503999/82646941-b4d00780-9c15-11ea-8302-a83ebb97e54b.PNG)
 
-
-The django instance modification part took more time but once completed the project progressed faster.
+For this sprint the work was easier and the issues could be completed faster than previous sprints. 
 
 ## Brun-up (Velocity) Graph
 ![velocity](https://user-images.githubusercontent.com/47503999/82646864-9833cf80-9c15-11ea-8a53-aa2fcb4157f3.PNG)
@@ -30,5 +30,5 @@ For the conclusions we need to reflect improvement points reflected by our custo
 
 | Client Improvement  | Description |  
 |---|---|
-| Keep developing corporate initial page | Add fetures for non-registered users  |  
 | Reservation page calendar  |  Deploy a calendar feature for the reservation view | 
+|Improve the filter section| Enhance the filters from the reservation and planning views |
