@@ -20,9 +20,9 @@
 The django instance modification part took more time but once completed the project progressed faster.
 
 ## Brun-up (Velocity) Graph
+![velocity](https://user-images.githubusercontent.com/47503999/82646864-9833cf80-9c15-11ea-8a53-aa2fcb4157f3.PNG)
 
-
-The graph only shows the progress from the first sprint. It reflects the work done with the high and epic labeled issues.
+The graph only shows the progress from the third sprint. It reflects the work done with the high and epic labeled issues.
 
 ## Client Improvements 
 
